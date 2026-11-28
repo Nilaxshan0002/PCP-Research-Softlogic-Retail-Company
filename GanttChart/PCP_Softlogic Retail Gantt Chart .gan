@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2025-01-14" view-index="0" gantt-divider-location="429" resource-divider-location="300" version="3.3.3322" locale="en_GB">
+    <description/>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd15" name="Notes" width="20" order="-1"/>
+        <field id="tpd3" name="Name" width="244" order="0"/>
+        <field id="tpd4" name="Begin date" width="92" order="1"/>
+        <field id="tpd5" name="End date" width="92" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="210" order="0"/>
+        <field id="1" name="Default role" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="a1c487a293384c8594a35975e505bf04" name="PHASE 1: PLANNING &amp; PREPARATION" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-01-01" duration="108" complete="0" expand="true"/>
+        <task id="1" uid="e2c780eea98e44dba2cddd9174ce1210" name="Project Initiation &amp; Team Formation" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-01-01" duration="23" complete="0" expand="true"/>
+        <task id="2" uid="99b25f2994e345adb97dc635c140b07c" name="Stakeholder Analysis &amp; Requirements" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-01-01" duration="43" complete="0" expand="true"/>
+        <task id="3" uid="801078929d3c49f5a8ddfd23786d0b2c" name="Vendor Selection &amp; Contracting" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-01-31" duration="31" complete="0" expand="true"/>
+        <task id="4" uid="7d2f48d0fbc04bc796b517ca2ab971e3" name="Budget Finalization &amp; Approval" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-02-17" duration="30" complete="0" expand="true"/>
+        <task id="5" uid="287c05a1ec1a45ce8151bed31fd5cccb" name="PHASE 2: SYSTEM DEVELOPMENT" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-01-01" duration="108" complete="0" expand="true"/>
+        <task id="6" uid="39935c3f71a4421694c0e1609301d469" name="AI Platform Architecture Design" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-02-03" duration="41" complete="0" expand="true"/>
+        <task id="7" uid="fd6f49eb15b6430db97d9712a60e8643" name="Recommendation Engine Development" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-02-17" duration="45" complete="0" expand="true"/>
+        <task id="8" uid="f5b892f33f314bc3a76eb8aed138b7af" name="Chatbot &amp; NLP System Development" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-02-28" duration="66" complete="0" expand="true"/>
+        <task id="9" uid="d37dd022638841f5ae6d0675c78456b4" name="Data Integration &amp; API Development" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-31" duration="45" complete="0" expand="true"/>
+        <task id="10" uid="a01c18fc6d5a4ad1b66d69f93071088f" name="PHASE 3: TESTING &amp; QUALITY ASSURANCE" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-01-01" duration="108" complete="0" expand="true"/>
+        <task id="11" uid="c6b6baecf126480c92dc31e951996999" name="Unit Testing &amp; Module Validation" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-03" duration="65" complete="0" expand="true"/>
+        <task id="12" uid="3dac584ee6144c14bb968b2201043369" name="Integration Testing" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-17" duration="55" complete="0" expand="true"/>
+        <task id="13" uid="9427b54af17c4db195681e4441f403bb" name="User Acceptance Testing (UAT)" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-17" duration="55" complete="0" expand="true"/>
+        <task id="14" uid="f428b56e66eb4d75b71f7110a2fe196d" name="Performance &amp; Security Testing" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-04-01" duration="44" complete="0" expand="true"/>
+        <task id="15" uid="7d2138d2bcb74e4cb4138aae9dd35a65" name="PHASE 4: DEPLOYMENT &amp; LAUNCH" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-01-01" duration="108" complete="0" expand="true"/>
+        <task id="16" uid="b2b3f86c69ac4b76bde65c0d85c8a38f" name="Pilot Launch (Odel Website)" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-04-01" duration="44" complete="0" expand="true"/>
+        <task id="17" uid="8e3c2dd9f9d847ce8e411556b688085f" name="Staff Training Program" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-04-10" duration="32" complete="0" expand="true"/>
+        <task id="18" uid="a8b6c02c991c4a94a7670535d42a652d" name="Full System Rollout" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-17" duration="50" complete="0" expand="true"/>
+        <task id="19" uid="072a92406adf4cf7833320c0f8d63ff7" name="Marketing &amp; Customer Communication" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-03-31" duration="45" complete="0" expand="true"/>
+        <task id="20" uid="9a9bfabd0ed54b9584ef42f1af9df08c" name="PHASE 5: POST-LAUNCH &amp; OPTIMIZATION" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-01-01" duration="108" complete="0" expand="true"/>
+        <task id="21" uid="5a3b75f04c4844f0bffa8141a924f85b" name="Performance Monitoring &amp; Analytics" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-05-01" duration="22" complete="0" expand="true"/>
+        <task id="22" uid="46728b3b828c44d58012d0590749df17" name="System Optimization &amp; Updates" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-05-01" duration="22" complete="0" expand="true"/>
+        <task id="23" uid="e01bc2527c8b4a86b33b8e880a113f53" name="Continuous Improvement Cycle" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-05-15" duration="12" complete="0" expand="true"/>
+        <task id="24" uid="a12224ef09104581a4eb1841f4635ad8" name="Project Evaluation &amp; Reporting" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2025-05-01" duration="22" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+    <roles roleset-name="SoftwareDevelopment"/>
+</project>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="PCP Student Work " company="" webLink="http://" view-date="2025-12-20" view-index="0" gantt-divider-location="471" resource-divider-location="300" version="3.3.3320" locale="en_GB">
+    <description/>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd3" name="Name" width="259" order="0"/>
+        <field id="tpd4" name="Begin date" width="98" order="1"/>
+        <field id="tpd5" name="End date" width="98" order="2"/>
+        <field id="tpd15" name="Notes" width="20" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="210" order="0"/>
+        <field id="1" name="Default role" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="true"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="75f88b03fb8f4311b3bd4a0a6dec0b7d" name="PHASE 1: RESEARCH &amp; ANALYSIS" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-12-16" duration="33" complete="0" thirdDate="2025-12-16" thirdDate-constraint="1" expand="true"/>
+        <task id="1" uid="b5d0526a4886489c9b1bdcd4da6152ab" name="Literature Review" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-04" duration="14" complete="0" expand="true"/>
+        <task id="2" uid="1da46017d1ee486bb0e1f0d2258f27e8" name="Company Analysis (Softlogic)" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-03" duration="15" complete="0" expand="true"/>
+        <task id="3" uid="e95cd10547d14b0f94555992afd49468" name="Market Analysis (Sri Lanka)" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-03" duration="9" complete="0" expand="true"/>
+        <task id="4" uid="69250d6a1cec4c15941c19998a920035" name="Primary Data Collection" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-04" duration="15" complete="0" expand="true"/>
+        <task id="5" uid="0f8d39edcf7a4e799f5309931b2a7ec2" name="PHASE 2: PROJECT PLANNING" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-12-23" duration="34" complete="0" expand="true"/>
+        <task id="6" uid="4901161621bf431cb8e50846bd001ffb" name="WBS Development" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-03" duration="16" complete="0" expand="true"/>
+        <task id="7" uid="41c5cb88aee94703aa48f035a56a9591" name="Gantt Chart Creation" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-04" duration="15" complete="0" expand="true"/>
+        <task id="8" uid="1ff548efc32a4ec3b7deed181dd5d77c" name="Resource Allocation Planning" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-10" duration="8" complete="0" expand="true"/>
+        <task id="9" uid="89e3975dac094668b6e515f72312dd36" name="Risk Assessment" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-04" duration="14" complete="0" expand="true"/>
+        <task id="10" uid="f304ce1d22014fd8a00bdcf9138bbe21" name="PHASE 3: DOCUMENTATION" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-12-23" duration="34" complete="0" expand="true"/>
+        <task id="11" uid="b6512274a0ab4153bd0af3eba1d8f85f" name="Report Writing" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-10" duration="8" complete="0" expand="true"/>
+        <task id="12" uid="bec71255d0304aa99d39503df3a07417" name="Recommendations Development" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-10" duration="8" complete="0" expand="true"/>
+        <task id="13" uid="4800f5a29d0f4eb9b74a441a3d6295fc" name="Ethical Considerations" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-11" duration="7" complete="0" expand="true"/>
+        <task id="14" uid="b1a79549215f428abc4f740a2e754730" name="References Compilation" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-11" duration="7" complete="0" expand="true"/>
+        <task id="15" uid="df3da229a6d144ffbd9aad73d3b680a1" name="PHASE 4: PRESENTATION &amp; SUBMISSION" shape="1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1" meeting="false" start="2025-12-23" duration="34" complete="0" expand="true"/>
+        <task id="16" uid="7d1681b827ba4722ab8994cb069b549b" name="Presentation Slides" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-11" duration="8" complete="0" expand="true"/>
+        <task id="17" uid="d792befa76174628950c27bd4f7ba497" name="Speaker Notes" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-14" duration="4" complete="0" expand="true"/>
+        <task id="18" uid="9c825bbaeeb648c7b04e03cc0b7bc04b" name="Final Editing" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-13" duration="13" complete="0" expand="true"/>
+        <task id="19" uid="f8679caad735474f9b07fd727c9e8306" name="Submission Preparation" shape="0,1,1,0,1,1,1,1,1,1,1,1,0,1,1,0" meeting="false" start="2026-01-17" duration="11" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
